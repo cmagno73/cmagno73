@@ -14,3 +14,17 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+I am Carlos Magno, a Full Stack programmer, software engineer and a senior Delphi developer since version 2. 
+Currently, I work with 
+  - HTML
+  - CSS
+  - JavaScript
+  - SQL databases.
+
+I am skilled in 
+  - Git/GitHub
+  - React
+  - Figma.
+
+
