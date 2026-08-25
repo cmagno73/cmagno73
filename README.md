@@ -27,4 +27,5 @@ I am skilled in
   - React
   - Figma.
 
+[![Carlos Magno stats](https://github-stats-extended.vercel.app/api?username=cmagno73)](https://github.com/stats-organization/github-stats-extended)
 
