@@ -26,6 +26,8 @@ I am skilled in
   - Git/GitHub
   - React
   - Figma.
+  - Delphi
+
 
 [![Carlos Magno stats](https://github-stats-extended.vercel.app/api?username=cmagno73)](https://github.com/stats-organization/github-stats-extended)
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=cmagno73&langs_count=4&theme=catppuccin_latte)](https://github-stats-extended.vercel.app/api/top-langs?username=cmagno73&langs_count=4&theme=catppuccin_latte)
