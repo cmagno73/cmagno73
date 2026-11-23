@@ -20,13 +20,15 @@ Currently, I work with
   - HTML
   - CSS
   - JavaScript
-  - SQL databases.
+  - SQL databases
+  - NoSQL
 
 I am skilled in 
   - Git/GitHub
   - React
   - Figma.
   - Delphi
+  - Astah UML
 
 
 [![Carlos Magno stats](https://github-stats-extended.vercel.app/api?username=cmagno73)](https://github.com/stats-organization/github-stats-extended)
